@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="윤빛종합관리">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08253f"/>
+      <stop offset="1" stop-color="#159ad4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round">
+    <path d="M16 25h17.5a5.2 5.2 0 1 0-5.2-5.2"/>
+    <path d="M16 33h22.5a5.2 5.2 0 1 1-5.2 5.2"/>
+    <path d="M16 41h9.5"/>
+  </g>
+  <circle cx="45.5" cy="41" r="4.2" fill="#38bdf8"/>
+</svg>

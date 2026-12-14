@@ -58,6 +58,7 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
+video { max-width: 100%; }
 
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
 
@@ -1189,11 +1190,31 @@ button { font: inherit; color: inherit; }
 .footer__col li a + span,
 .footer__col li { color: rgba(224, 236, 246, .72); }
 .footer__bottom {
-  padding: 18px 24px;
-  border-top: 1px solid rgba(255, 255, 255, .1);
-  font-size: 12.5px;
-  color: rgba(224, 236, 246, .55);
+  padding: 0 24px 22px;
+  font-size: 12px;
+  color: rgba(224, 236, 246, .5);
 }
+.footer__biz {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  padding: 20px 0 14px;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+  font-style: normal;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: rgba(224, 236, 246, .6);
+}
+.footer__biz b {
+  margin-right: 6px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, .82);
+}
+.footer__biz a {
+  color: rgba(255, 255, 255, .82);
+  border-bottom: 1px solid rgba(255, 255, 255, .28);
+}
+.footer__copy { margin-top: 10px; }
 
 /* =========================================================
    모바일 하단 상담바
@@ -1337,7 +1358,8 @@ button { font: inherit; color: inherit; }
   .footer__inner { grid-template-columns: 1fr 1fr; gap: 24px 16px; padding-bottom: 30px; }
   .footer__brand { grid-column: 1 / -1; }
   .footer__col li { font-size: 13px; }
-  .footer__bottom { padding: 16px 18px; font-size: 12px; }
+  .footer__bottom { padding: 0 18px 20px; font-size: 11.5px; }
+  .footer__biz { gap: 5px 16px; padding: 16px 0 12px; font-size: 11.5px; }
 
   .mobile-bar {
     position: fixed;

@@ -1547,6 +1547,295 @@ button { font: inherit; color: inherit; }
   .brand__text strong { font-size: 16px; }
 }
 
+/* =========================================================
+   사업 분야 카드 (메인 #services)
+   ========================================================= */
+.svc-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.svc-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 26px 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.svc-card:hover,
+.svc-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: #cfe0ef;
+  box-shadow: var(--shadow-md);
+}
+.svc-card__no {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  color: var(--blue-600);
+}
+.svc-card__icon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin-top: 16px;
+  border-radius: 16px;
+  background: linear-gradient(140deg, var(--blue-50) 0%, #e2f2fc 100%);
+  color: var(--blue-700);
+}
+.svc-card__icon svg { width: 28px; height: 28px; }
+.svc-card h3 {
+  margin-top: 18px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+.svc-card p {
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+.svc-card .chips { margin-top: 14px; gap: 6px; }
+.svc-card .chips li { padding: 5px 11px; font-size: 12px; }
+.svc-card__more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px dashed #dbe6f1;
+  color: var(--blue-600);
+  font-size: 14.5px;
+  font-weight: 800;
+}
+.svc-card__more > span:last-child { transition: transform .18s ease; }
+.svc-card:hover .svc-card__more > span:last-child { transform: translateX(4px); }
+
+.mt-lg { margin-top: 18px; }
+
+.nav__list a[aria-current="page"] { color: var(--ink); font-weight: 800; }
+.nav__list a[aria-current="page"]::after { transform: scaleX(1); }
+
+/* =========================================================
+   서브 페이지 (사업 분야 상세)
+   ========================================================= */
+.page-hero { padding: 26px 0 8px; }
+
+.page-hero__card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4.4vw, 56px);
+  background:
+    radial-gradient(120% 140% at 88% 8%, rgba(21, 154, 212, .3) 0%, rgba(21, 154, 212, 0) 55%),
+    linear-gradient(135deg, #0e2134 0%, var(--navy) 42%, var(--navy-2) 100%);
+  box-shadow: var(--shadow-lg);
+  isolation: isolate;
+  color: #fff;
+}
+
+.page-hero__inner {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  color: rgba(207, 230, 244, .62);
+}
+.crumb a { color: rgba(207, 230, 244, .92); }
+.crumb a:hover { text-decoration: underline; }
+.crumb__sep { opacity: .55; }
+.crumb__now { color: #fff; font-weight: 700; }
+
+.page-hero__badge {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .06);
+  color: #cfe6f4;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.page-hero__title {
+  margin-top: 18px;
+  font-size: clamp(30px, 4.4vw, 44px);
+  line-height: 1.28;
+  font-weight: 800;
+  letter-spacing: -.035em;
+}
+.page-hero__title .accent { color: #5ec8f0; }
+
+.page-hero__lead {
+  margin-top: 16px;
+  max-width: 620px;
+  color: rgba(226, 238, 247, .82);
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
+.page-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.page-hero__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+.page-hero__points li {
+  position: relative;
+  padding-left: 17px;
+  color: rgba(222, 236, 246, .8);
+  font-size: 13px;
+}
+.page-hero__points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.page-hero__deco {
+  position: absolute;
+  right: -26px;
+  bottom: -30px;
+  z-index: 1;
+  width: clamp(150px, 24vw, 300px);
+  color: rgba(255, 255, 255, .08);
+  pointer-events: none;
+}
+.page-hero__deco svg { width: 100%; height: auto; }
+
+/* ---------- 상세 페이지 공통 카드 ---------- */
+.tile-grid {
+  display: grid;
+  gap: 16px;
+}
+.tile-grid--2 { grid-template-columns: repeat(2, 1fr); }
+.tile-grid--3 { grid-template-columns: repeat(3, 1fr); }
+
+.tile {
+  padding: 26px 24px 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.tile:hover {
+  transform: translateY(-3px);
+  border-color: #d5e4f1;
+  box-shadow: var(--shadow-md);
+}
+.tile--soft { background: #f8fbfe; }
+
+.tile__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--blue-50);
+  color: var(--blue-700);
+}
+.tile__icon svg { width: 26px; height: 26px; }
+
+.tile h3 {
+  margin-top: 16px;
+  font-size: 17.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+.tile p {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--muted);
+}
+.tile ul { display: grid; gap: 6px; margin-top: 12px; }
+.tile ul li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: var(--muted);
+}
+.tile ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+/* ---------- 하단 문의 유도 ---------- */
+.cta-band {
+  display: grid;
+  grid-template-columns: 1.35fr .65fr;
+  gap: 26px;
+  align-items: center;
+  padding: clamp(26px, 3.6vw, 42px);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(90% 130% at 92% 6%, rgba(21, 154, 212, .3) 0%, rgba(21, 154, 212, 0) 60%),
+    linear-gradient(135deg, #0e2134 0%, var(--navy) 44%, var(--navy-2) 100%);
+  box-shadow: var(--shadow-lg);
+  color: #fff;
+}
+.cta-band .eyebrow { color: #6fd0f3; }
+.cta-band h2 {
+  margin-top: 10px;
+  font-size: clamp(22px, 2.7vw, 29px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -.025em;
+}
+.cta-band p {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(226, 238, 247, .8);
+}
+.cta-band__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cta-band__actions .btn { width: 100%; }
+
 /* ---------- 접근성: 모션 최소화 ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -1557,4 +1846,45 @@ button { font: inherit; color: inherit; }
     animation-iteration-count: 1 !important;
     transition-duration: .001ms !important;
   }
+}
+
+/* =========================================================
+   사업 분야 · 서브 페이지 반응형
+   ========================================================= */
+@media (max-width: 980px) {
+  .svc-cards { grid-template-columns: 1fr; }
+  .tile-grid--2,
+  .tile-grid--3 { grid-template-columns: 1fr; }
+  .cta-band { grid-template-columns: 1fr; }
+  .cta-band__actions { flex-direction: row; flex-wrap: wrap; }
+  .cta-band__actions .btn { width: auto; flex: 1 1 200px; }
+}
+
+@media (max-width: 880px) {
+  .page-hero { padding-top: 16px; }
+  .page-hero__card { border-radius: 22px; }
+  .page-hero__deco { width: 140px; right: -18px; bottom: -20px; opacity: .9; }
+}
+
+@media (max-width: 640px) {
+  .page-hero__card { padding: 24px 20px 26px; }
+  .page-hero__badge { margin-top: 16px; font-size: 12px; padding: 7px 13px; }
+  .page-hero__title { margin-top: 14px; font-size: clamp(25px, 7.2vw, 32px); }
+  .page-hero__lead { font-size: 14.5px; line-height: 1.74; }
+  .page-hero__actions { margin-top: 22px; gap: 9px; }
+  .page-hero__actions .btn { width: 100%; font-size: 15px; padding: 14px 16px; }
+  .page-hero__points { margin-top: 22px; padding-top: 18px; gap: 7px 14px; }
+  .page-hero__points li { font-size: 12.5px; }
+
+  .svc-card { padding: 22px 20px 20px; }
+  .svc-card__icon { width: 48px; height: 48px; border-radius: 14px; }
+  .svc-card h3 { font-size: 18.5px; }
+
+  .tile { padding: 22px 20px 24px; }
+  .tile h3 { font-size: 16.5px; }
+  .tile p { font-size: 14px; }
+
+  .cta-band { padding: 24px 20px; border-radius: 20px; }
+  .cta-band__actions { flex-direction: column; }
+  .cta-band__actions .btn { width: 100%; }
 }

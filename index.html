@@ -23,7 +23,7 @@
   <meta property="og:locale" content="ko_KR">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="./styles.css?v=6">
+  <link rel="stylesheet" href="./styles.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -141,8 +141,8 @@
 
       <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
         <ul class="nav__list">
-          <li><a href="#why">세척 강점</a></li>
-          <li><a href="#services">세척 분야</a></li>
+          <li><a href="#why">회사 소개</a></li>
+          <li><a href="#services">사업 분야</a></li>
           <li><a href="#process">세척 공정</a></li>
           <li><a href="#cases">세척 사례</a></li>
           <li><a href="#field">세척 현장</a></li>
@@ -248,47 +248,76 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">SERVICES</p>
-          <h2 id="services-title">기종과 현장에 맞는 세척</h2>
-          <p class="lead">에어컨은 종류마다 분해 방식과 세척 부위가 다릅니다. 현장에서 기종과 오염도를 먼저 확인한 뒤, 가장 알맞은 방법으로 진행합니다.</p>
+          <h2 id="services-title">사업 분야</h2>
+          <p class="lead">시설을 맡아 관리하는 일을 세 갈래로 나눠 진행합니다. 필요한 분야를 눌러 자세한 내용을 확인하세요.</p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="세척 분야 선택">
-          <button class="tab is-active" id="tab-system" type="button" role="tab" aria-selected="true" aria-controls="panel-system" data-target="panel-system">시스템 에어컨 1way·4way</button>
-          <button class="tab" id="tab-home" type="button" role="tab" aria-selected="false" aria-controls="panel-home" tabindex="-1" data-target="panel-home">벽걸이·스탠드·투인원</button>
-          <button class="tab" id="tab-public" type="button" role="tab" aria-selected="false" aria-controls="panel-public" tabindex="-1" data-target="panel-public">어린이집·학교·관공서</button>
-        </div>
+        <div class="svc-cards">
+          <a class="svc-card" href="./ac-cleaning.html">
+            <span class="svc-card__no">사업 분야 01</span>
+            <span class="svc-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="5" width="19" height="7.5" rx="2"/>
+                <path d="M6 9h12"/>
+                <path d="M6.5 16.5 5 19M12 16.5 10.5 19M17.5 16.5 16 19"/>
+              </svg>
+            </span>
+            <h3>냉난방기 분해 세척</h3>
+            <p>벽걸이·스탠드·투인원부터 사무실·관공서의 시스템 에어컨(1way·4way)까지. 열교환기·송풍팬·드레인 판을 완전 분해해 고압 세척하고 친환경 인증 세제로 살균합니다.</p>
+            <ul class="chips">
+              <li>시스템 1way·4way</li>
+              <li>벽걸이·스탠드</li>
+              <li>3개월 무상 A/S</li>
+            </ul>
+            <span class="svc-card__more">
+              <span>자세히 보기</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
 
-        <div class="service-panel" id="panel-system" role="tabpanel" aria-labelledby="tab-system">
-          <h3>시스템 에어컨 · 1way · 4way</h3>
-          <p>천장형 실내기를 보양한 뒤 팬과 열교환기, 드레인 판을 분해해 고압 세척합니다. 사무실·매장·관공서의 다량 설치 현장도 운영에 지장이 없도록 순서대로 진행합니다.</p>
-          <ul class="chips">
-            <li>시스템 4way</li>
-            <li>시스템 1way</li>
-            <li>천장형 실내기</li>
-            <li>다량 설치 현장</li>
-          </ul>
-        </div>
+          <a class="svc-card" href="./disinfection.html">
+            <span class="svc-card__no">사업 분야 02</span>
+            <span class="svc-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3Z"/>
+                <path d="m9 12 2.2 2.2L15.5 10"/>
+              </svg>
+            </span>
+            <h3>소독 방역</h3>
+            <p>사무실·어린이집·학교·상가·관공서의 공간 살균 소독과 ULV 초미립자 분무 소독, 해충 방역 관리. 정기 관리와 1회 방문 모두 가능합니다.</p>
+            <ul class="chips">
+              <li>공간 살균 소독</li>
+              <li>ULV 분무 소독</li>
+              <li>해충 방역</li>
+            </ul>
+            <span class="svc-card__more">
+              <span>자세히 보기</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
 
-        <div class="service-panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" hidden>
-          <h3>가정용 · 벽걸이 · 스탠드 · 투인원</h3>
-          <p>거실·안방·아이방의 에어컨까지. 먼지와 곰팡이로 막힌 열교환기와 송풍팬을 분해해 씻어 내고, 물이 고이는 드레인 판까지 세척·살균합니다.</p>
-          <ul class="chips">
-            <li>벽걸이</li>
-            <li>스탠드</li>
-            <li>투인원</li>
-            <li>가정집</li>
-          </ul>
-        </div>
-
-        <div class="service-panel" id="panel-public" role="tabpanel" aria-labelledby="tab-public" hidden>
-          <h3>어린이집 · 학교 · 관공서</h3>
-          <p>아이들이 쓰는 공간이라 위생 기준이 더 까다롭습니다. 공공기관이 요구하는 냉난방기 세척 기준에 맞춰 작업하고, 정기 관리 일정도 함께 정할 수 있습니다.</p>
-          <ul class="chips">
-            <li>어린이집</li>
-            <li>학교</li>
-            <li>관공서</li>
-            <li>정기 관리</li>
-          </ul>
+          <a class="svc-card" href="./interior.html">
+            <span class="svc-card__no">사업 분야 03</span>
+            <span class="svc-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18"/>
+                <path d="M6 21V8l6-4 6 4v13"/>
+                <path d="M10.5 21v-5h3v5"/>
+                <path d="M9 11h1.5M13.5 11h1.5"/>
+              </svg>
+            </span>
+            <h3>실내외 인테리어</h3>
+            <p>사무실·상가·매장·공공시설의 실내 리모델링과 외벽 도장·방수·마감 보수. 현장 실측으로 범위를 정하고 맞춤 견적으로 진행합니다.</p>
+            <ul class="chips">
+              <li>칸막이·도장·바닥</li>
+              <li>조명·집기 보수</li>
+              <li>외부 도장·방수</li>
+            </ul>
+            <span class="svc-card__more">
+              <span>자세히 보기</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
@@ -645,10 +674,11 @@
       <div class="footer__col">
         <h3>바로가기</h3>
         <ul>
-          <li><a href="#why">세척 강점</a></li>
-          <li><a href="#services">세척 분야</a></li>
-          <li><a href="#process">세척 공정</a></li>
-          <li><a href="#cases">세척 사례</a></li>
+          <li><a href="#why">회사 소개</a></li>
+          <li><a href="#services">사업 분야</a></li>
+          <li><a href="./ac-cleaning.html">냉난방기 분해 세척</a></li>
+          <li><a href="./disinfection.html">소독 방역</a></li>
+          <li><a href="./interior.html">실내외 인테리어</a></li>
           <li><a href="#faq">자주 묻는 질문</a></li>
           <li><a href="https://blog.naver.com/younbit20" target="_blank" rel="noopener noreferrer">네이버 블로그 <span aria-hidden="true">↗</span></a></li>
         </ul>

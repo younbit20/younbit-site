@@ -1,5 +1,5 @@
 /* =========================================================
-   윤빛종합관리 — 에어컨 분해 세척 전문
+   윤빛종합관리 — 종합 시설관리 전문
    디자인: 라이트 배경 + 화이트 카드 + 네이비/블루 포인트
    ========================================================= */
 
@@ -1378,6 +1378,11 @@ button { font: inherit; color: inherit; }
   .area-card { grid-column: 1 / -1; }
   .tip-card { grid-column: 1 / -1; }
   .footer__inner { grid-template-columns: 1fr 1fr; gap: 26px 20px; }
+}
+
+@media (max-width: 1040px) {
+  .nav__list { gap: 16px; }
+  .nav__list a { font-size: 14px; }
 }
 
 @media (max-width: 880px) {

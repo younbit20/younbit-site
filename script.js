@@ -122,7 +122,7 @@
     var type = val(typeEl);
     var count = val(countEl);
     if (type || count) {
-      lines.push('기종: ' + type + (count ? ' / ' + count + '대' : ''));
+      lines.push('분야: ' + type + (count ? ' / ' + count : ''));
     }
     if (val(memoEl)) lines.push('문의: ' + val(memoEl));
 
